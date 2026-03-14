@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CompotPC — Подготовка логотипа</title>
+    <style>
+      :root{--bg:#0f1013;--line:#2a2b31;--y:#ffd100}
+      body{margin:0;font-family:system-ui,Segoe UI,Roboto,Arial;background:var(--bg);color:#e8e8ec}
+      .wrap{width:min(1100px,94vw);margin:24px auto}
+      .row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+      .card{border:1px solid var(--line);border-radius:12px;padding:12px;background:#12141a}
+      h1{margin:0 0 14px}
+      label{display:grid;gap:6px;margin:8px 0}
+      input[type="range"]{width:100%}
+      .controls{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+      .btns{display:flex;gap:8px;margin-top:12px}
+      button{padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:#14161d;color:#fff;cursor:pointer}
+      button.primary{background:linear-gradient(180deg,var(--y),#e4b800);color:#111;border-color:transparent;font-weight:800}
+      canvas{width:100%;background:#0b0c10;border:1px dashed #30323a;border-radius:10px}
+      .hint{color:#a3a4ac;font-size:13px}
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>Подготовка логотипа (CompotPC)</h1>
+      <p class="hint">1) Загрузите исходное изображение логотипа (как в вашей картинке). 2) Пипетками кликните по жёлтому и чёрному фону. 3) Подстройте допуски. 4) Экспортируйте PNG/WebP с прозрачностью и сохраните как <code>assets/img/logo-full.png</code> и/или <code>logo-full.webp</code>.</p>
+
+      <div class="row">
+        <div class="card">
+          <label>Загрузить файл
+            <input type="file" id="file" accept="image/*" />
+          </label>
+          <div class="controls">
+            <div>
+              <label>Пипетка фона A (жёлтый)
+                <input type="color" id="pickA" value="#ffd100" />
+              </label>
+              <label>Допуск A
+                <input type="range" id="tolA" min="0" max="255" value="70" />
+              </label>
+            </div>
+            <div>
+              <label>Пипетка фона B (чёрный)
+                <input type="color" id="pickB" value="#000000" />
+              </label>
+              <label>Допуск B
+                <input type="range" id="tolB" min="0" max="255" value="70" />
+              </label>
+            </div>
+          </div>
+          <div class="controls">
+            <div>
+              <label>Мягкость края
+                <input type="range" id="feather" min="0" max="40" value="8" />
+              </label>
+            </div>
+            <div>
+              <label>Обрезка пустых краёв
+                <input type="checkbox" id="autocrop" checked />
+              </label>
+            </div>
+          </div>
+          <div class="btns">
+            <button id="process">Обработать</button>
+            <button id="exportPNG" class="primary">Скачать PNG</button>
+            <button id="exportWEBP">Скачать WebP</button>
+          </div>
+        </div>
+        <div class="card">
+          <canvas id="canvas" width="1200" height="900"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <script src="logo-prep.js"></script>
+  </body>
+  </html>
+
+

@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="theme-color" content="#0b0b0b" />
+    <title>CompotPC — ниндзя-ремонт компьютеров в Краснодаре</title>
+    <meta name="description" content="CompotPC — все частные мастера Краснодара в одном месте. Единые прозрачные цены. Телеграм-бот: диагностика по фото. Быстрый выезд и гарантия.">
+
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Пропустить к содержимому</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#">
+          <img src="assets/img/logo.svg" alt="CompotPC" class="brand-logo" />
+          <span class="brand-name">CompotPC</span>
+        </a>
+        <nav class="site-nav" aria-label="Главная навигация">
+          <button class="nav-toggle" aria-expanded="false" aria-label="Меню"><span></span></button>
+          <ul class="nav-list">
+            <li><a href="#services">Услуги</a></li>
+            <li><a href="#pricing">Цены</a></li>
+            <li><a href="#masters">Мастера</a></li>
+            <li><a href="#bot">Телеграм‑бот</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+          </ul>
+        </nav>
+        <a class="header-cta btn btn--primary" href="#" id="openBookingHeader">Оформить заявку</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy" data-animate>
+            <h1>
+              <span class="overline">Краснодар</span>
+              Ниндзя‑ремонт вашей техники
+            </h1>
+            <p class="lead">
+              Все частные мастера города в одном месте. <strong>Единые прозрачные цены</strong>,
+              быстрая помощь и гарантия. Чиним быстрее, чем вы успеете сказать «Компот».
+            </p>
+            <div class="hero-cta">
+              <button class="btn btn--primary" id="openBooking">Вызвать мастера</button>
+              <a class="btn btn--ghost" id="tgHero" href="#" rel="noopener">Написать в Telegram</a>
+            </div>
+            <ul class="badges">
+              <li class="badge"><span class="dot"></span> Проверенные мастера</li>
+              <li class="badge"><span class="dot"></span> Одинаковые цены для всех</li>
+              <li class="badge"><span class="dot"></span> Диагностика по фото</li>
+            </ul>
+          </div>
+          <div class="hero-art" data-animate>
+            <img src="assets/img/ninja-hero.svg" alt="Ниндзя‑логотип: мастер за компьютером" />
+            <div class="floating-card card" aria-hidden="true">
+              <div class="card-emoji">⚡</div>
+              <div>
+                <div class="card-title">Срочный выезд</div>
+                <div class="card-sub">от 30 минут</div>
+              </div>
+            </div>
+            <div class="floating-stats">
+              <div class="stat"><span id="statMasters">120+</span><label>мастеров</label></div>
+              <div class="stat"><span id="statRating">4.95</span><label>средняя оценка</label></div>
+              <div class="stat"><span id="statJobs">15k</span><label>успешных ремонтов</label></div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-decor" aria-hidden="true"></div>
+      </section>
+
+      <!-- Why us -->
+      <section class="whyus" id="why" data-animate>
+        <div class="container">
+          <h2>Почему CompotPC</h2>
+          <div class="why-grid">
+            <div class="why-card">
+              <div class="why-ico">🥷</div>
+              <h3>Все мастера — как один ниндзя</h3>
+              <p>Собрали лучших частных мастеров Краснодара. Проверяем портфолио и качество на каждом заказе.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-ico">💸</div>
+              <h3>Единые, прозрачные цены</h3>
+              <p>Никаких «а вот это еще сверху». Прайс один для всех. Смотрите сразу — платите ровно столько же.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-ico">🤖</div>
+              <h3>Диагностика по фото</h3>
+              <p>Наш Telegram‑бот подскажет ориентировочную проблему. Прикрепите фото — получите предварительный план.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-ico">🛡️</div>
+              <h3>Гарантия до 6 месяцев</h3>
+              <p>Официальная гарантия на работы и детали. Если что — вернемся и доведем до идеала.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-ico">🚀</div>
+              <h3>Скорость ниндзя</h3>
+              <p>Приедем от 30 минут или заберём в мастерскую. Следим за сроками — опоздания не в нашем стиле.</p>
+            </div>
+            <div class="why-card">
+              <div class="why-ico">💳</div>
+              <h3>Оплата как удобно</h3>
+              <p>Наличные, карта, перевод. Чек и закрывающие документы по запросу.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section class="services" id="services" data-animate>
+        <div class="container">
+          <h2>Услуги</h2>
+          <div class="services-grid" id="servicesGrid">
+            <!-- Filled by JS from data.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing -->
+      <section class="pricing" id="pricing" data-animate>
+        <div class="container">
+          <div class="pricing-head">
+            <h2>Прозрачные цены</h2>
+            <p>Одинаковые для всех мастеров платформы. Выбирайте проблему — видите стоимость.</p>
+          </div>
+
+          <div class="price-controls">
+            <div class="select">
+              <label for="categorySelect">Категория</label>
+              <select id="categorySelect"></select>
+            </div>
+            <div class="select">
+              <label for="deviceSelect">Устройство</label>
+              <select id="deviceSelect"></select>
+            </div>
+            <div class="search">
+              <label for="priceSearch">Поиск</label>
+              <input id="priceSearch" type="search" placeholder="Например: замена термопасты" />
+            </div>
+          </div>
+
+          <div class="price-table-wrap">
+            <table class="price-table" id="priceTable" aria-describedby="pricing">
+              <thead>
+                <tr>
+                  <th>Работа</th>
+                  <th>Описание</th>
+                  <th class="th-right">Цена, ₽</th>
+                </tr>
+              </thead>
+              <tbody>
+                <!-- Filled by JS -->
+              </tbody>
+            </table>
+          </div>
+
+          <div class="price-note">
+            <span>Примечание:</span> Цены фиксированы для типовых работ. Сложные случаи согласуются до начала ремонта.
+          </div>
+        </div>
+      </section>
+
+      <!-- Masters -->
+      <section class="masters" id="masters" data-animate>
+        <div class="container">
+          <div class="mast-head">
+            <h2>Наши мастера</h2>
+            <div class="mast-filters">
+              <div class="select">
+                <label for="districtSelect">Район</label>
+                <select id="districtSelect"></select>
+              </div>
+              <div class="select">
+                <label for="skillSelect">Специализация</label>
+                <select id="skillSelect"></select>
+              </div>
+            </div>
+          </div>
+          <div class="mast-grid" id="mastersGrid">
+            <!-- Filled by JS -->
+          </div>
+          <div class="mast-cta">
+            <button class="btn btn--primary" id="openBooking2">Оформить заявку</button>
+            <a class="btn btn--ghost" id="tgMasters" href="#" rel="noopener">Связаться в Telegram</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Telegram bot -->
+      <section class="bot" id="bot" data-animate>
+        <div class="container bot-inner">
+          <div class="bot-copy">
+            <h2>Телеграм‑бот: диагностика по фото</h2>
+            <p>Отправьте фото или опишите симптомы — бот подскажет вероятную проблему и цену, а также создаст заявку мастеру.</p>
+            <ul class="bot-steps">
+              <li>Запустите бота</li>
+              <li>Прикрепите фото/видео</li>
+              <li>Получите план действий и стоимость</li>
+            </ul>
+            <div class="bot-cta">
+              <a class="btn btn--primary" id="tgBotBtn" href="#" rel="noopener">Открыть бота</a>
+              <button class="btn btn--ghost" id="copyBot">Скопировать @бот</button>
+            </div>
+            <div class="micro">P.S. Ниндзя не всегда видит через корпус, но старается ✌️</div>
+          </div>
+          <div class="bot-art">
+            <div class="bot-card card">
+              <div class="card-emoji">🤳</div>
+              <div>
+                <div class="card-title">Фотодиагностика</div>
+                <div class="card-sub">ответ за минуту</div>
+              </div>
+            </div>
+            <img src="assets/img/ninja-bot.svg" alt="Ниндзя-бот CompotPC" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section class="reviews" data-animate>
+        <div class="container">
+          <h2>Отзывы клиентов</h2>
+          <div class="reviews-grid" id="reviewsGrid">
+            <!-- Filled by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="faq" data-animate>
+        <div class="container">
+          <h2>Частые вопросы</h2>
+          <div class="accordion" id="faq">
+            <div class="acc-item">
+              <button class="acc-title" aria-expanded="false">Сколько стоит выезд?</button>
+              <div class="acc-body">В черте города выезд бесплатный при выполнении работ. Если только диагностика — действует фиксированная стоимость, указанная в прайсе.</div>
+            </div>
+            <div class="acc-item">
+              <button class="acc-title" aria-expanded="false">Какая гарантия на ремонт?</button>
+              <div class="acc-body">На работы — до 6 месяцев, на детали — по условиям производителя. Все фиксируем в заказ‑наряде.</div>
+            </div>
+            <div class="acc-item">
+              <button class="acc-title" aria-expanded="false">Как выбираете мастера?</button>
+              <div class="acc-body">Алгоритм учитывает специализацию, рейтинг, загруженность и ваш район. В любом случае цены одинаковые.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contacts">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <img src="assets/img/logo.svg" alt="CompotPC" />
+          <div>
+            <div class="brand-name">CompotPC</div>
+            <div class="brand-sub">Ниндзя‑ремонт компьютерной техники</div>
+          </div>
+        </div>
+        <div class="footer-grid">
+          <div>
+            <div class="footer-title">Контакты</div>
+            <ul class="footer-list">
+              <li><a id="telLink" href="tel:+70000000000">+7 000 000‑00‑00</a></li>
+              <li><a id="tgLink" href="#" rel="noopener">Telegram</a></li>
+              <li><a id="emailLink" href="mailto:hello@compotpc.ru">hello@compotpc.ru</a></li>
+              <li>Краснодар</li>
+            </ul>
+          </div>
+          <div>
+            <div class="footer-title">Навигация</div>
+            <ul class="footer-list">
+              <li><a href="#services">Услуги</a></li>
+              <li><a href="#pricing">Цены</a></li>
+              <li><a href="#masters">Мастера</a></li>
+              <li><a href="#bot">Телеграм‑бот</a></li>
+            </ul>
+          </div>
+          <div>
+            <div class="footer-title">Юмор ниндзя</div>
+            <p class="footer-joke">Мы не делаем скриншот монитора на кнопочный — мы его чиним.</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <div>© <span id="year"></span> CompotPC</div>
+          <div class="micro">Используя сайт, вы подтверждаете согласие с обработкой персональных данных для оформления заявки.</div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div class="modal" id="bookingModal" aria-hidden="true" role="dialog" aria-modal="true">
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-card" role="document">
+        <button class="modal-close" id="closeBooking" aria-label="Закрыть">×</button>
+        <h3>Заявка на ремонт</h3>
+        <form id="bookingForm" class="form">
+          <div class="form-row">
+            <label>Имя
+              <input type="text" name="name" placeholder="Как к вам обращаться" required />
+            </label>
+            <label>Телефон
+              <input type="tel" name="phone" placeholder="+7 ___ ___‑__‑__" required />
+            </label>
+          </div>
+          <div class="form-row">
+            <label>Адрес (или район)
+              <input type="text" name="address" placeholder="Например: Фестивальный, ул. ..." />
+            </label>
+          </div>
+          <div class="form-row">
+            <label>Устройство
+              <input type="text" name="device" placeholder="ПК / Ноутбук / Моноблок / Принтер ..." />
+            </label>
+          </div>
+          <div class="form-row">
+            <label>Что случилось?
+              <textarea name="problem" rows="4" placeholder="Опишите симптомы, ошибки, когда началось..." required></textarea>
+            </label>
+          </div>
+          <div class="form-row form-actions">
+            <button type="submit" class="btn btn--primary">Отправить в Telegram</button>
+            <button type="button" class="btn btn--ghost" id="openBotFromForm">Открыть бота</button>
+          </div>
+          <div class="micro">Мы сформируем текст заявки, скопируем в буфер и откроем Telegram‑бота.</div>
+        </form>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="assets/js/data.js" defer></script>
+    <script src="assets/js/app.js" defer></script>
+  </body>
+  </html>
+
+

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="520" viewBox="0 0 640 520" fill="none">
+  <defs>
+    <linearGradient id="yg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD100"/>
+      <stop offset="1" stop-color="#E4B800"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feOffset dy="8"/>
+      <feGaussianBlur stdDeviation="14"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .35 0"/>
+      <feBlend/>
+    </filter>
+  </defs>
+  <rect width="640" height="520" rx="24" fill="#0F1013"/>
+  <g filter="url(#shadow)">
+    <rect x="120" y="120" width="400" height="260" rx="18" fill="#13151a" stroke="rgba(255,255,255,0.08)"/>
+    <rect x="160" y="150" width="320" height="140" rx="10" fill="#0c0d10"/>
+    <rect x="240" y="300" width="160" height="14" rx="7" fill="url(#yg)"/>
+  </g>
+  <g>
+    <circle cx="320" cy="210" r="70" fill="#0c0d10" stroke="rgba(255,255,255,0.08)"/>
+    <circle cx="320" cy="210" r="64" fill="url(#yg)"/>
+    <path d="M292 208c16 0 20-12 24-20 4 8 8 20 24 20-16 0-20 12-24 20-4-8-8-20-24-20z" fill="#111"/>
+  </g>
+  <g>
+    <rect x="110" y="410" width="420" height="20" rx="10" fill="#121318"/>
+    <rect x="130" y="414" width="140" height="12" rx="6" fill="#15171c"/>
+    <rect x="370" y="414" width="140" height="12" rx="6" fill="#15171c"/>
+  </g>
+</svg>
+
+
